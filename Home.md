@@ -1,7 +1,8 @@
 Welcome to the recipes wiki!
 
 ====================================
-Ver política por defecto del firewall UFW en Ubuntu.
+
+# Ver política por defecto del firewall UFW en Ubuntu.
 
 `# ufw status verbose`
 
